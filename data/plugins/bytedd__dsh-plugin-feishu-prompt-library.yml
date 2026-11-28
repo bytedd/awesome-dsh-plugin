@@ -1,0 +1,6 @@
+url: https://github.com/bytedd/dsh-plugin-feishu-prompt-library
+name: bytedd/dsh-plugin-feishu-prompt-library
+category: tools
+description:
+  en: 'Feishu Cloud Library is a local-first prompt manager for DeepSeek Harness: create, edit, search, copy and delete prompts from a sidebar page, with automatic synchronization to a Feishu Base table through lark-cli.'
+  zh: '飞书云词库：本地优先的 DSH 提示词管理器，在侧栏新建、编辑、搜索、复制和删除提示词，并通过 lark-cli 自动同步到飞书多维表格。'
